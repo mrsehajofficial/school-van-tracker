@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: school-van-tracker-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DEFAULT_VAN_CODE
+        value: SCHOOL1
+      - key: DEFAULT_VAN_NAME
+        value: School Van 1
+      - key: DEFAULT_DRIVER_PIN
+        value: "1234"
+      - key: ADMIN_PIN
+        value: "admin1234"
+      - key: FAILOVER_TIMEOUT_SECONDS
+        value: "35"
+      - key: OSRM_ENABLED
+        value: "true"
+      - key: DATABASE_PATH
+        value: /data/school_van.db
+      - key: MAX_TRIP_HOURS
+        value: "8"
+      - key: FIREBASE_PROJECT_ID
+        value: cis-staff-vann
+      # Paste your Firebase service account JSON string in Render dashboard
+      # to enable background / killed-app push notifications via FCM HTTP v1.
+      - key: FCM_SERVICE_ACCOUNT_JSON
+        sync: false
+    disk:
+      name: van-db
+      mountPath: /data
+      sizeGB: 1

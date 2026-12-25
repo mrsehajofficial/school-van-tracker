@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "294597119650",
+    "project_id": "cis-staff-vann",
+    "storage_bucket": "cis-staff-vann.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:294597119650:android:93ec1c2e98a17d41c851fb",
+        "android_client_info": {
+          "package_name": "com.schoolbus.school_van_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeLge_ervW_afE91Hn7lG7vi4MSudWbmE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
